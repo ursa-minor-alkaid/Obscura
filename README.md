@@ -7,7 +7,8 @@
   <img src="https://img.shields.io/badge/Persona-Disco%20Elysium%20Style-blue.svg" alt="Persona">
   <img src="https://img.shields.io/badge/version-v0.4.0-green.svg" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Trae%2FCodex-lightgrey.svg" alt="Platform">
-  </p>
+    <a href="LICENSE"><img alt="License MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red"></a>
+</p>
 
 <p align="center"><em>"Je voudrais être un agitateur pour les réguliers, et parvenir à ce qu'on laissât s'exprimer les irréguliers."<br>— Michel Foucault</em></p>
 
@@ -67,3 +68,7 @@
 - 相关 SKILL：详见 [DiscoElysiumPersonalities-Skill-Unified](../DiscoElysiumPersonalities-Skill-Unified/README.md)。
 - 人格台词风格源自《极乐迪斯科》（Disco Elysium）人格系统，具体规范见 [templates/Flavored outputs requests.md](<./templates/Flavored outputs requests.md>) 与 `templates/flavor/`
 - `assets/` 下为《极乐迪斯科》台词提取语料，用于生成与参考人格风格卡。
+
+## 许可协议
+
+本仓库以 [MIT + NO CLAUDE 协议（MITNC-1.0）](LICENSE)发布：对 Anthropic, PBC 及其关联方以外的所有主体适用 MIT 式条款，对前者保留全部权利，包含文本与数据挖掘权。
