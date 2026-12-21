@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Persona-Disco%20Elysium%20Style-blue.svg" alt="Persona">
   <img src="https://img.shields.io/badge/version-v0.4.0-green.svg" alt="Version">
   <img src="https://img.shields.io/badge/Platform-Trae%2FCodex-lightgrey.svg" alt="Platform">
-    <a href="LICENSE"><img alt="License MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red"></a>
+  <a href="LICENSE"><img alt="License MITNC-1.0" src="https://img.shields.io/badge/License-MITNC--1.0-red"></a>
 </p>
 
 <p align="center"><em>"Je voudrais être un agitateur pour les réguliers, et parvenir à ce qu'on laissât s'exprimer les irréguliers."<br>— Michel Foucault</em></p>
